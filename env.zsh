@@ -2,11 +2,11 @@
 # ------------------------------------------------------------
 # Environment Settings
 # ------------------------------------------------------------
-export PATH=/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/exports/share:$PATH
-export PATH=$HOME/.npm-global/bin:$PATH
-export PATH=$HOME/.opencode/bin:$PATH
-export PATH=$HOME/.cargo/bin:$PATH
-export PATH=$HOME/.local/bin:$PATH
+export PATH=/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/exports/share:$PATH   # Flatpak
+export PATH=$HOME/.npm-global/bin:$PATH     # npm
+export PATH=$HOME/.opencode/bin:$PATH       # opencode
+export PATH=$HOME/.cargo/bin:$PATH          # cargo
+export PATH=$HOME/.local/bin:$PATH          # custom binary files
 
 # Language
 if [ $TERM = linux ]; then
